@@ -41,7 +41,7 @@ git branch <your branch>
 4. Ensure the test suite passes.
 ```bash
 # Run tests
-go test ..
+go test .
 ```
 5. Commit & push your changes to your branch
 ```bash
