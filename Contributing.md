@@ -40,8 +40,8 @@ git branch <your branch>
 3. If you've changed APIs, update the [documentation](https://tsdoc.org/).
 4. Ensure the test suite passes.
 ```bash
-# Run library & server-side tests
-go test ./server ./shared
+# Run tests
+go test ..
 ```
 5. Commit & push your changes to your branch
 ```bash
