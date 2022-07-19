@@ -1,0 +1,1 @@
+The only dependencies `stalk` requires are the OS-level dependencies of the [`github.com/fsnotify/fsnotify`](https://github.com/fsnotify/fsnotify) library.
